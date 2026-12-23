@@ -1,6 +1,6 @@
-# SpiderWeb 中文模型
+# Spiderweb 中文模型
 
-**[下载 SpiderWeb 10M Integrated](https://github.com/spiderweb647/SpiderWeb-5M/raw/refs/heads/main/SpiderWeb_10M_Integrated.zip)** · [下载 5M 轻量版](https://github.com/spiderweb647/SpiderWeb-5M/raw/refs/heads/main/SpiderWeb_5M_%E8%BD%BB%E9%87%8F%E7%89%88.zip) · [校验文件](./SHA256SUMS.txt)
+**[下载 SpiderWeb 10M Integrated](https://github.com/spiderweb647/Spiderweb/raw/refs/heads/main/SpiderWeb_10M_Integrated.zip)** · [下载 5M 轻量版](https://github.com/spiderweb647/Spiderweb/raw/refs/heads/main/SpiderWeb_5M_%E8%BD%BB%E9%87%8F%E7%89%88.zip) · [校验文件](./SHA256SUMS.txt)
 
 两个版本都包含权重、词表、Python 推理代码和本机网页界面，可以在 CPU 上离线运行。首次试用建议下载 **10M Integrated**。需要复现早期 5M 实验时，使用原版轻量包。
 
